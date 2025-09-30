@@ -1,0 +1,1 @@
+# Vector store package for Sentiment Analysis RAG System

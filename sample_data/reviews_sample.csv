@@ -1,0 +1,101 @@
+id,text,rating,date,product,language,source
+1,"Este producto es excelente, superó todas mis expectativas. La calidad es increíble y llegó muy rápido.",5,2024-01-15,Smartphone X1,es,amazon
+2,"The battery life is amazing! I can use it all day without charging. Highly recommended.",5,2024-01-14,Smartphone X1,en,google
+3,"O produto chegou com defeito, a tela estava rachada. Muito decepcionante.",1,2024-01-13,Smartphone X1,pt,mercadolibre
+4,"Buen producto en general, pero el precio me parece un poco alto para lo que ofrece.",3,2024-01-12,Smartphone X1,es,amazon
+5,"Outstanding customer service! They solved my issue in minutes. The device works perfectly.",5,2024-01-11,Smartphone X1,en,amazon
+6,"A câmera é fantástica, as fotos ficam com qualidade profissional. Vale cada centavo.",5,2024-01-10,Smartphone X1,pt,magazine
+7,"No me gustó nada. Se calienta mucho cuando lo uso para juegos. No lo recomiendo.",2,2024-01-09,Smartphone X1,es,facebook
+8,"Perfect size and weight. Fits comfortably in my hand. The screen quality is top-notch.",4,2024-01-08,Smartphone X1,en,google
+9,"Entrega foi super rápida, mas o produto veio sem o carregador. Tive que comprar separadamente.",3,2024-01-07,Smartphone X1,pt,amazon
+10,"La interfaz es muy intuitiva y fácil de usar. Mi hija de 8 años la entiende perfectamente.",4,2024-01-06,Smartphone X1,es,amazon
+11,"Terrible experience. The phone stopped working after 2 weeks. Customer service is unhelpful.",1,2024-01-05,Smartphone X1,en,amazon
+12,"Produto mediano. Funciona bem para uso básico, mas não é nada extraordinário.",3,2024-01-04,Smartphone X1,pt,amazon
+13,"Excelente relación calidad-precio. Para el presupuesto que tenía, no pude encontrar nada mejor.",4,2024-01-03,Smartphone X1,es,mercadolibre
+14,"The camera quality in low light is disappointing. Expected much better for this price range.",2,2024-01-02,Smartphone X1,en,google
+15,"A duração da bateria é excelente. Consigo usar o dia todo sem precisar carregar.",5,2024-01-01,Smartphone X1,pt,magazine
+16,"Muy contento con la compra. El sonido es cristalino y los auriculares incluidos son de buena calidad.",5,2024-01-16,Auriculares Pro,es,amazon
+17,"Good sound quality but the cable is too short. Would be better with wireless option.",3,2024-01-15,Auriculares Pro,en,amazon
+18,"Fones de ouvido perfeitos para exercícios. Não saem da orelha e são resistentes ao suor.",5,2024-01-14,Auriculares Pro,pt,magazine
+19,"Se rompieron a los 3 meses de uso normal. La calidad de construcción es muy pobre.",1,2024-01-13,Auriculares Pro,es,amazon
+20,"Comfortable to wear for long periods. Great for gaming and music. Highly recommend!",5,2024-01-12,Auriculares Pro,en,google
+21,"O som é bom, mas o preço está muito alto comparado com outras opções do mercado.",2,2024-01-11,Auriculares Pro,pt,amazon
+22,"Diseño elegante y moderno. Se ven muy profesionales. La calidad de audio es excepcional.",5,2024-01-10,Auriculares Pro,es,facebook
+23,"The noise cancellation feature is amazing. Perfect for flights and noisy environments.",5,2024-01-09,Auriculares Pro,en,amazon
+24,"Chegaram rapidamente e bem embalados. Som limpo e graves potentes. Recomendo!",4,2024-01-08,Auriculares Pro,pt,amazon
+25,"No son los mejores que he probado, pero por el precio están bien. Sonido decente.",3,2024-01-07,Auriculares Pro,es,mercadolibre
+26,"Battery life could be better. Need to charge them every day with moderate use.",3,2024-01-06,Auriculares Pro,en,amazon
+27,"Excelente custo-benefício. Para quem procura qualidade sem gastar muito, é perfeito.",4,2024-01-05,Auriculares Pro,pt,magazine
+28,"La tablet es perfecta para trabajar desde casa. La pantalla es grande y muy nítida.",5,2024-01-17,Tablet Max,es,amazon
+29,"Great for reading and watching videos. The display is bright and colors are vivid.",4,2024-01-16,Tablet Max,en,amazon
+30,"A bateria dura muito tempo. Posso usar por horas sem me preocupar em carregar.",5,2024-01-15,Tablet Max,pt,amazon
+31,"Muy lenta para abrir aplicaciones. Se cuelga constantemente. No la recomiendo.",1,2024-01-14,Tablet Max,es,amazon
+32,"Excellent build quality. Feels premium and solid. The stylus works perfectly.",5,2024-01-13,Tablet Max,en,google
+33,"Ótima para desenhar e tomar notas. A caneta stylus é muito precisa e responsiva.",5,2024-01-12,Tablet Max,pt,magazine
+34,"El sistema operativo es muy fluido. No he tenido ningún problema de rendimiento.",4,2024-01-11,Tablet Max,es,amazon
+35,"A bit expensive but worth it for the features. The camera quality is surprisingly good.",4,2024-01-10,Tablet Max,en,amazon
+36,"Produto chegou com arranhões na tela. Embalagem estava danificada durante o transporte.",2,2024-01-09,Tablet Max,pt,amazon
+37,"Perfecta para los niños. Muy resistente y tiene buen control parental. La recomiendo.",5,2024-01-08,Tablet Max,es,amazon
+38,"The speakers are louder than expected. Great for video calls and presentations.",4,2024-01-07,Tablet Max,en,google
+39,"Interface muito intuitiva. Fácil de configurar e usar. Perfeita para toda a família.",4,2024-01-06,Tablet Max,pt,amazon
+40,"Buena tablet para uso básico, pero no sirve para juegos pesados o edición de video.",3,2024-01-05,Tablet Max,es,mercadolibre
+41,"Storage space fills up quickly. Would recommend getting the higher capacity version.",3,2024-01-04,Tablet Max,en,amazon
+42,"A qualidade da câmera frontal é excelente para videochamadas de trabalho.",4,2024-01-03,Tablet Max,pt,magazine
+43,"El smartwatch es muy útil para hacer ejercicio. Monitorea todo perfectamente.",5,2024-01-18,SmartWatch Z,es,amazon
+44,"Love the health tracking features. Helps me stay motivated with my fitness goals.",5,2024-01-17,SmartWatch Z,en,amazon
+45,"A pulseira é confortável e o design é elegante. Uso o dia todo sem incomodar.",4,2024-01-16,SmartWatch Z,pt,amazon
+46,"Se desconfiguró solo y perdí todos mis datos de ejercicio. Muy frustrante.",1,2024-01-15,SmartWatch Z,es,amazon
+47,"Battery lasts only one day. Expected much more for a smartwatch in this price range.",2,2024-01-14,SmartWatch Z,en,google
+48,"As funcionalidades de saúde são muito precisas. Monitora batimentos e sono perfeitamente.",5,2024-01-13,SmartWatch Z,pt,magazine
+49,"Fácil de configurar con el teléfono. Las notificaciones llegan perfectamente.",4,2024-01-12,SmartWatch Z,es,amazon
+50,"The GPS tracking is accurate. Perfect for running and outdoor activities.",5,2024-01-11,SmartWatch Z,en,amazon
+51,"A tela é muito pequena e difícil de ler. Seria melhor com uma tela maior.",2,2024-01-10,SmartWatch Z,pt,amazon
+52,"Muy buen diseño y materiales de calidad. Se siente premium en la muñeca.",4,2024-01-09,SmartWatch Z,es,amazon
+53,"Water resistance works great. Used it while swimming without any issues.",5,2024-01-08,SmartWatch Z,en,google
+54,"O preço está justo pela qualidade oferecida. Vale a pena o investimento.",4,2024-01-07,SmartWatch Z,pt,magazine
+55,"La laptop es increíblemente rápida. Perfecta para trabajo pesado y multitarea.",5,2024-01-19,Laptop Ultra,es,amazon
+56,"Excellent performance for gaming and video editing. Runs everything smoothly.",5,2024-01-18,Laptop Ultra,en,amazon
+57,"O design é lindo e a construção é sólida. Muito bem acabada e elegante.",5,2024-01-17,Laptop Ultra,pt,amazon
+58,"Se calienta mucho cuando trabajo con programas pesados. Los ventiladores son ruidosos.",2,2024-01-16,Laptop Ultra,es,amazon
+59,"The keyboard feels great to type on. Backlight is perfect for working in dark environments.",4,2024-01-15,Laptop Ultra,en,google
+60,"A tela tem cores vibrantes e boa resolução. Perfeita para design gráfico.",5,2024-01-14,Laptop Ultra,pt,magazine
+61,"Excelente duración de batería. Puedo trabajar todo el día sin necesidad de cargar.",5,2024-01-13,Laptop Ultra,es,amazon
+62,"A bit heavy to carry around. Would prefer a lighter model for travel.",3,2024-01-12,Laptop Ultra,en,amazon
+63,"Os ports USB são bem posicionados e funcionam perfeitamente. Boa conectividade.",4,2024-01-11,Laptop Ultra,pt,amazon
+64,"El precio es muy alto para las características que ofrece. Hay opciones más baratas.",2,2024-01-10,Laptop Ultra,es,mercadolibre
+65,"The display quality is outstanding. Colors are accurate and brightness is perfect.",5,2024-01-09,Laptop Ultra,en,google
+66,"Sistema operacional rápido e estável. Não tive nenhum problema até agora.",4,2024-01-08,Laptop Ultra,pt,amazon
+67,"Los altavoces suenan muy bien para una laptop. No necesito altavoces externos.",4,2024-01-07,Laptop Ultra,es,amazon
+68,"Storage space is generous. Fast SSD makes everything load quickly.",5,2024-01-06,Laptop Ultra,en,amazon
+69,"A webcam tem boa qualidade para videochamadas profissionais. Imagem nítida.",4,2024-01-05,Laptop Ultra,pt,magazine
+70,"La cámara es impresionante. Las fotos salen con una calidad profesional increíble.",5,2024-01-20,Cámara Digital Pro,es,amazon
+71,"Amazing image stabilization. Perfect for shooting videos while walking or moving.",5,2024-01-19,Cámara Digital Pro,en,amazon
+72,"As configurações automáticas funcionam muito bem. Ideal para iniciantes em fotografia.",4,2024-01-18,Cámara Digital Pro,pt,amazon
+73,"Muy complicada de usar. Los menús son confusos y la interfaz no es intuitiva.",2,2024-01-17,Cámara Digital Pro,es,amazon
+74,"The lens quality is exceptional. Sharp images even in challenging lighting conditions.",5,2024-01-16,Cámara Digital Pro,en,google
+75,"A bateria dura pouco tempo. Preciso carregar várias baterias para um dia de uso.",2,2024-01-15,Cámara Digital Pro,pt,amazon
+76,"Excelente para fotografía de paisajes. Los colores son muy vivos y naturales.",5,2024-01-14,Cámara Digital Pro,es,amazon
+77,"Compact size makes it perfect for travel photography. Easy to carry around.",4,2024-01-13,Cámara Digital Pro,en,amazon
+78,"O zoom óptico é muito potente. Consigo fotografar detalhes de muito longe.",5,2024-01-12,Cámara Digital Pro,pt,magazine
+79,"El flash es muy potente, tal vez demasiado. Las fotos quedan sobreexpuestas.",3,2024-01-11,Cámara Digital Pro,es,amazon
+80,"Great for low-light photography. Night mode produces surprisingly good results.",5,2024-01-10,Cámara Digital Pro,en,google
+81,"A qualidade de vídeo 4K é excelente. Muito estável e com cores precisas.",5,2024-01-09,Cámara Digital Pro,pt,amazon
+82,"El micrófono externo funciona perfectamente. Audio muy claro en las grabaciones.",4,2024-01-08,Cámara Digital Pro,es,amazon
+83,"The touch screen interface is responsive and easy to navigate.",4,2024-01-07,Cámara Digital Pro,en,amazon
+84,"Vem com muitos acessórios úteis. Bolsa, lentes extras e tripé inclusos.",4,2024-01-06,Cámara Digital Pro,pt,magazine
+85,"El robot aspiradora es muy silencioso y eficiente. Limpia toda la casa perfectamente.",5,2024-01-21,Robot Aspiradora Smart,es,amazon
+86,"Amazing navigation system. Never gets stuck and returns to base automatically.",5,2024-01-20,Robot Aspiradora Smart,en,amazon
+87,"A função de mapeamento é muito inteligente. Aprende o layout da casa rapidamente.",5,2024-01-19,Robot Aspiradora Smart,pt,amazon
+88,"Se atasca constantemente debajo de los muebles. Muy molesto tener que rescatarlo.",1,2024-01-18,Robot Aspiradora Smart,es,amazon
+89,"The app control is convenient. Can schedule cleaning while I'm at work.",4,2024-01-17,Robot Aspiradora Smart,en,google
+90,"A bateria dura bastante tempo. Limpa a casa toda com uma única carga.",4,2024-01-16,Robot Aspiradora Smart,pt,amazon
+91,"Muy fácil de configurar y usar. La aplicación móvil es muy intuitiva.",4,2024-01-15,Robot Aspiradora Smart,es,amazon
+92,"Suction power is excellent. Picks up pet hair and dust effectively.",5,2024-01-14,Robot Aspiradora Smart,en,amazon
+93,"O filtro é fácil de limpar e trocar. Manutenção muito simples.",4,2024-01-13,Robot Aspiradora Smart,pt,magazine
+94,"A veces se confunde y limpia la misma área varias veces. Podría ser más eficiente.",3,2024-01-12,Robot Aspiradora Smart,es,amazon
+95,"The virtual barriers feature works perfectly. Keeps it away from delicate areas.",5,2024-01-11,Robot Aspiradora Smart,en,google
+96,"Muito silencioso durante a limpeza. Posso usar mesmo quando as crianças dormem.",5,2024-01-10,Robot Aspiradora Smart,pt,amazon
+97,"Los accesorios de repuesto son caros. Debería incluir más en la caja.",2,2024-01-09,Robot Aspiradora Smart,es,amazon
+98,"Self-emptying feature is a game changer. Don't have to think about it for weeks.",5,2024-01-08,Robot Aspiradora Smart,en,amazon
+99,"A tecnologia de detecção de sujeira funciona muito bem. Foca nas áreas mais sujas.",5,2024-01-07,Robot Aspiradora Smart,pt,magazine
+100,"Excelente inversión para mantener la casa limpia sin esfuerzo. Lo recomiendo totalmente.",5,2024-01-06,Robot Aspiradora Smart,es,amazon
